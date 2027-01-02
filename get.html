@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Canvassed · Learn to look at a painting</title>
+<meta name="description" content="An art history app for iPhone and Android: a painting a day from the world’s great museums, narrated rooms by movement, and games to play with friends. Free.">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="alternate" hreflang="es" href="es/get.html">
+</head>
+<body class="landing">
+<header class="l-top">
+<a class="l-wordmark" href="index.html"><img class="l-icon" src="img/icon-96.png" width="40" height="40" alt="">Canvassed</a>
+<nav aria-label="Canvassed">
+<a href="#app">The app</a><a href="#museums">For museums</a><a href="https://www.instagram.com/canvassedart/" rel="me noopener">Instagram</a><a href="es/get.html" hreflang="es" lang="es">Español</a>
+</nav>
+</header>
+<main>
+<section class="l-hero" id="app">
+<div class="l-copy">
+<h1>Learn to look at a painting.</h1>
+<p class="l-lead">A painting a day from the world’s great museums, narrated rooms by movement, and games to play with friends. For iPhone and Android, in English and Spanish. Free.</p>
+<ul class="l-stats" aria-label="The collection in numbers"><li><strong>1,542</strong> paintings</li><li><strong>273</strong> painters</li><li><strong>12</strong> movements</li></ul>
+<div class="l-get">
+<a class="l-store" id="ios" href="https://apps.apple.com/app/id6836879021"><span>Download on the</span> <strong>App Store</strong></a>
+<a class="l-store" id="android" href="https://play.google.com/store/apps/details?id=app.canvassed"><span>Get it on</span> <strong>Google Play</strong></a>
+<figure class="l-qr"><img src="qr/get-en.svg" width="84" height="84" alt="QR code: opens the Canvassed download page on your phone"><figcaption>Scan with your phone</figcaption></figure>
+</div>
+</div>
+<div class="l-wall" role="group" aria-label="Screens from the app">
+<figure class="l-work"><div class="l-frame"><img src="img/shot-en-1.jpg" width="520" height="1131" alt="The Today screen: the painting of the day, Allegory of the Planets and Continents by Tiepolo, with its title, painter and museum."></div><figcaption class="l-label"><strong>A painting a day</strong>Today, with its story and audio</figcaption></figure>
+<figure class="l-work"><div class="l-frame"><img src="img/shot-en-2.jpg" width="520" height="1131" alt="A guided room: Leonardo da Vinci’s Ginevra de’ Benci with a circle on her face and a narrated line about the composition."></div><figcaption class="l-label"><strong>Guided rooms</strong>Short narrated films, one look at a time</figcaption></figure>
+<figure class="l-work"><div class="l-frame"><img src="img/shot-en-5.jpg" width="520" height="1131" alt="A quiz question under a landscape painting: “Which movement is this?”, with four answers."></div><figcaption class="l-label"><strong>Test your eye</strong>Movements, painters and details</figcaption></figure>
+</div>
+</section>
+<section class="l-row">
+<div>
+<h2>Collections in the app</h2>
+<p>Paintings from <strong>42 museums</strong>, each image credited, including the open collections of the National Gallery of Art, the Art Institute of Chicago, The Metropolitan Museum of Art, the Rijksmuseum and the Cleveland Museum of Art.</p>
+</div>
+<div id="museums">
+<h2>For museums and press</h2>
+<p>Ideas for a room, an exhibition tie in or a feature: <a href="mailto:canvassed.app@gmail.com">canvassed.app@gmail.com</a></p>
+</div>
+</section>
+</main>
+<footer class="l-foot">
+<p>Canvassed, an art history app</p>
+<nav aria-label="Site pages"><a href="privacy.html">Privacy</a><a href="delete-account.html">Delete account</a><a href="credits.html">Image credits</a><a href="https://www.instagram.com/canvassedart/" rel="me noopener">Instagram @canvassedart</a></nav>
+</footer>
+<script>
+(function(){
+  var d="site";
+  var c=(new URLSearchParams(location.search).get('c')||d).replace(/[^a-z0-9-]/gi,'').slice(0,40)||d;
+  var ios="https://apps.apple.com/app/id6836879021"+'?ct='+c+"&pt=129827653&mt=8";
+  var play="https://play.google.com/store/apps/details?id=app.canvassed"+'&referrer='+encodeURIComponent('utm_source=canvassed&utm_medium=link&utm_campaign='+c);
+  document.getElementById('ios').href=ios;document.getElementById('android').href=play;
+  var ua=navigator.userAgent;
+  var apple=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  try{navigator.sendBeacon("https://nsaxqecculzvxdamnbok.supabase.co/rest/v1/rpc/log_link_scan?apikey=sb_publishable_Kzd58bCEK2_vzQmpdX7T5g_BQqgCNTk",new URLSearchParams({p_code:c,p_device:apple?'ios':/Android/.test(ua)?'android':'other'}))}catch(e){}
+  if(apple){location.replace(ios)}else if(/Android/.test(ua)){location.replace(play)}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Canvassed · Aprende a mirar un cuadro</title>
+<meta name="description" content="Una app de historia del arte para iPhone y Android: cada día, un cuadro de los grandes museos del mundo, salas narradas movimiento a movimiento y juegos para retar a tus amigos. Gratis.">
+<link rel="stylesheet" href="../site.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="../index.html">
+</head>
+<body class="landing">
+<header class="l-top">
+<a class="l-wordmark" href="index.html"><img class="l-icon" src="../img/icon-96.png" width="40" height="40" alt="">Canvassed</a>
+<nav aria-label="Canvassed">
+<a href="#app">La app</a><a href="#museums">Para museos</a><a href="https://www.instagram.com/canvassedart/" rel="me noopener">Instagram</a><a href="../index.html" hreflang="en" lang="en">English</a>
+</nav>
+</header>
+<main>
+<section class="l-hero" id="app">
+<div class="l-copy">
+<h1>Aprende a mirar un cuadro.</h1>
+<p class="l-lead">Cada día, un cuadro de los grandes museos del mundo. Salas narradas movimiento a movimiento y juegos para retar a tus amigos. Para iPhone y Android, en español y en inglés. Gratis.</p>
+<ul class="l-stats" aria-label="La colección en cifras"><li><strong>1542</strong> cuadros</li><li><strong>273</strong> pintores</li><li><strong>12</strong> movimientos</li></ul>
+<div class="l-get">
+<a class="l-store" id="ios" href="https://apps.apple.com/app/id6836879021"><span>Descárgalo en el</span> <strong>App Store</strong></a>
+<a class="l-store" id="android" href="https://play.google.com/store/apps/details?id=app.canvassed"><span>Disponible en</span> <strong>Google Play</strong></a>
+<figure class="l-qr"><img src="../qr/get-es.svg" width="84" height="84" alt="Código QR: abre en tu móvil la página de descarga de Canvassed"><figcaption>Escanéalo con el móvil</figcaption></figure>
+</div>
+</div>
+<div class="l-wall" role="group" aria-label="Pantallas de la app">
+<figure class="l-work"><div class="l-frame"><img src="../img/shot-es-1.jpg" width="520" height="1131" alt="La pantalla Hoy: el cuadro del día, Alegoría de los planetas y los continentes de Tiepolo, con su título, su pintor y su museo."></div><figcaption class="l-label"><strong>Un cuadro cada día</strong>Hoy, con su historia y su audio</figcaption></figure>
+<figure class="l-work"><div class="l-frame"><img src="../img/shot-es-2.jpg" width="520" height="1131" alt="Una sala guiada: Mujer con sombrilla de Monet, con una frase narrada sobre las exposiciones de los impresionistas."></div><figcaption class="l-label"><strong>Salas guiadas</strong>Películas breves y narradas, mirada a mirada</figcaption></figure>
+<figure class="l-work"><div class="l-frame"><img src="../img/shot-es-5.jpg" width="520" height="1131" alt="Una pregunta del quiz bajo un cuadro: «¿Quién lo pintó?», con cuatro respuestas."></div><figcaption class="l-label"><strong>Pon a prueba tu ojo</strong>Movimientos, pintores y detalles</figcaption></figure>
+</div>
+</section>
+<section class="l-row">
+<div>
+<h2>Las colecciones de la app</h2>
+<p>Cuadros de <strong>42 museos</strong>, cada imagen con su crédito. Entre ellos, las colecciones abiertas de la National Gallery of Art, el Art Institute of Chicago, el Metropolitan Museum of Art, el Rijksmuseum y el Cleveland Museum of Art.</p>
+</div>
+<div id="museums">
+<h2>Para museos y prensa</h2>
+<p>¿Una idea para una sala, una exposición o un reportaje? Escríbenos a <a href="mailto:canvassed.app@gmail.com">canvassed.app@gmail.com</a></p>
+</div>
+</section>
+</main>
+<footer class="l-foot">
+<p>Canvassed, una app de historia del arte</p>
+<nav aria-label="Páginas del sitio"><a href="privacy.html">Privacidad</a><a href="delete-account.html">Eliminar la cuenta</a><a href="credits.html">Créditos de las imágenes</a><a href="https://www.instagram.com/canvassedart/" rel="me noopener">Instagram @canvassedart</a></nav>
+</footer>
+<script>
+(function(){
+  var d="web-home";
+  var c=(new URLSearchParams(location.search).get('c')||d).replace(/[^a-z0-9-]/gi,'').slice(0,40)||d;
+  var ios="https://apps.apple.com/app/id6836879021"+'?ct='+c+"&pt=129827653&mt=8";
+  var play="https://play.google.com/store/apps/details?id=app.canvassed"+'&referrer='+encodeURIComponent('utm_source=canvassed&utm_medium=link&utm_campaign='+c);
+  document.getElementById('ios').href=ios;document.getElementById('android').href=play;
+})();
+</script>
+</body>
+</html>
